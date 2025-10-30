@@ -1,0 +1,21 @@
+# Environnements virtuels
+env/
+venv/
+.venv/
+tensorflow_env/
+.tensorflow_env/
+
+# Fichiers temporaires
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+
+# Données d'entraînement (à ignorer)
+data/positives/
+data/negatives/
+data/anchors/
+
+# Optionnel : ignorer tout le dossier data
+# data/
